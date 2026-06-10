@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "coinregime"
+version = "0.1.0"
+description = "Is the crypto market bull, chop, or bear? Market regime label + per-coin RUN gate from public daily klines. No API keys, zero dependencies."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Rene Zander" }]
+keywords = ["crypto", "bitcoin", "market-regime", "trend-detection", "trading", "cli", "bull-bear-indicator", "market-breadth"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Office/Business :: Financial :: Investment",
+]
+
+[project.urls]
+Homepage = "https://github.com/renezander030/coinregime"
+Issues = "https://github.com/renezander030/coinregime/issues"
+
+[project.scripts]
+coinregime = "coinregime:main"
+
+[tool.setuptools]
+py-modules = ["coinregime"]
